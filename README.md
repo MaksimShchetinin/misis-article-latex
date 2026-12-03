@@ -9,6 +9,7 @@ LaTeX-шаблон статьи для сборника НИТУ «МИСиС»:
 
 **Устойчивость тематической кластеризации новостей при сокращении обучающей выборки**.
 
+- [Готовая статья в PDF](github_article/news-stability.pdf)
 - [Исходник XeLaTeX](github_article/article/news-stability.tex)
 - [Сборки PDF в GitHub Actions](https://github.com/MaksimShchetinin/misis-article-latex/actions/workflows/build.yml)
 - [Воспроизведение эксперимента и данные расчётов](github_article/README.md)

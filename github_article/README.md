@@ -1,6 +1,6 @@
 # Устойчивость тематической кластеризации новостей при сокращении обучающей выборки
 
-[Рукопись](article/news-stability.tex) · [Библиография](article/references.tex) · [Сборки Actions](https://github.com/MaksimShchetinin/misis-article-latex/actions/workflows/build.yml)
+[Готовая статья в PDF](news-stability.pdf) · [Рукопись](article/news-stability.tex) · [Библиография](article/references.tex) · [Сборки Actions](https://github.com/MaksimShchetinin/misis-article-latex/actions/workflows/build.yml)
 
 ## Сборка
 
@@ -11,7 +11,7 @@ mkdir -p build/research
 latexmk -xelatex -halt-on-error -interaction=nonstopmode -outdir=build/research article/news-stability.tex
 ```
 
-Итог локальной сборки и одноимённый артефакт GitHub Actions — `news-stability.pdf`. Артефакты шаблона и примера также собираются существующим заданием.
+Итог локальной сборки и одноимённый артефакт GitHub Actions — `news-stability.pdf`. Артефакты шаблона и примера также собираются существующим заданием. Постоянная копия PDF взята из [проверенной сборки статьи](https://github.com/MaksimShchetinin/misis-article-latex/actions/runs/47204032640) для коммита `e3ec31e`.
 
 ## Воспроизведение эксперимента
 
