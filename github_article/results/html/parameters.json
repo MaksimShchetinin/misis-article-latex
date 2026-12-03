@@ -1,0 +1,54 @@
+{
+  "dataset": "AG News train",
+  "dataset_url": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/555590db4219b1243abb1918effd6a7425a2d75f/data/ag_news_csv/train.csv",
+  "sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+  "per_label": 750,
+  "sample_seed": 42,
+  "split_seed": 43,
+  "split_fraction": 0.2,
+  "baseline_seed": 44,
+  "removal_fraction": 0.2,
+  "removal_seeds": [
+    101,
+    102,
+    103
+  ],
+  "init_seeds": [
+    201,
+    202,
+    203
+  ],
+  "removed_per_run": 480,
+  "tfidf": {
+    "stop_words": "english",
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "norm": "l2"
+  },
+  "kmeans": {
+    "n_clusters": 4,
+    "n_init": 10,
+    "init": "k-means++",
+    "algorithm": "lloyd"
+  },
+  "tfidf_features": 5832,
+  "n_zero_holdout": 0,
+  "partitions": {
+    "train": 2400,
+    "holdout": 600
+  },
+  "threads": 1,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  }
+}

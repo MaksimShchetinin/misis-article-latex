@@ -1,0 +1,7 @@
+{
+  "changed_train": 1119,
+  "changed_holdout": 294,
+  "holdout_rows_with_exact_text_overlap": 0,
+  "empty_texts": 0,
+  "truncated_entity_pattern": "(?<![&\\w])(#(?:\\d+|[xX][0-9a-fA-F]+)|quot|apos|amp|lt|gt|nbsp);"
+}

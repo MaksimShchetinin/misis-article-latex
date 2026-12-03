@@ -12,6 +12,8 @@
 *.fdb_latexmk
 *.xdv
 *.pdf
+!github_article/figures/article_*.pdf
+!github_article/news-stability.pdf
 
 /build/
 example/build/*

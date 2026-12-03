@@ -101,6 +101,7 @@ jobs:
             caption
             enumitem
             microtype
+            preprint
             setspace
             titlesec
             xurl

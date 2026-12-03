@@ -5,6 +5,14 @@ LaTeX-шаблон статьи для сборника НИТУ «МИСиС»:
 
 Шаблон воспроизводит оформление эталонной статьи. **Параметры вёрстки заданы в `misisarticle.cls`** — в `.tex`-файле остаётся текст и команды титула.
 
+## Научная статья
+
+**Устойчивость тематической кластеризации новостей при сокращении обучающей выборки**.
+
+- [Исходник XeLaTeX](github_article/article/news-stability.tex)
+- [Сборки PDF в GitHub Actions](https://github.com/MaksimShchetinin/misis-article-latex/actions/workflows/build.yml)
+- [Воспроизведение эксперимента и данные расчётов](github_article/README.md)
+
 ## Быстрый старт
 
 1. Откройте `article.tex`.
