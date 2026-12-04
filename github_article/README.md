@@ -11,7 +11,7 @@ mkdir -p build/research
 latexmk -xelatex -halt-on-error -interaction=nonstopmode -outdir=build/research article/news-stability.tex
 ```
 
-Итог локальной сборки и одноимённый артефакт GitHub Actions — `news-stability.pdf`. Артефакты шаблона и примера также собираются существующим заданием. Постоянная копия PDF взята из [проверенной сборки статьи](https://github.com/MaksimShchetinin/misis-article-latex/actions/runs/47204032640) для коммита `e3ec31e`.
+Итог локальной сборки и одноимённый артефакт GitHub Actions — `news-stability.pdf`. Артефакты шаблона и примера также собираются существующим заданием. Постоянная копия PDF взята из [проверенной сборки статьи](https://github.com/MaksimShchetinin/misis-article-latex/actions/runs/47287365349) для коммита `8e167c8`.
 
 ## Воспроизведение эксперимента
 
