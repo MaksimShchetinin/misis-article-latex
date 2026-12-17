@@ -1,0 +1,16 @@
+{
+  "seeds": [17, 26, 43, 61, 89],
+  "microclusters": 32,
+  "min_cluster_size": 24,
+  "representatives": 5,
+  "center_cosine_floor": 0.30,
+  "description_thresholds": [0.25, 0.35, 0.45, 0.55],
+  "target_topics": [12, 16, 20, 24, 28, 30],
+  "minilm": {"id": "sentence-transformers/all-MiniLM-L6-v2", "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"},
+  "qwen": {"id": "Qwen/Qwen2.5-0.5B-Instruct", "revision": "7ae557604adf67be50417f59c2c2f167def9a775"},
+  "embedding_tokens": 128,
+  "generation_tokens": 34,
+  "bootstrap_repetitions": 300,
+  "bootstrap_months": 3,
+  "bootstrap_seed": 773
+}

@@ -1,0 +1,102 @@
+{
+  "dump": "enwikinews.xml.bz2",
+  "sha256": "244b51017405cfab4433b8ddb68d7a20be837d219f2569a7b27224ab11a14a1b",
+  "counts": {
+    "main_pages": 22329,
+    "published": 21740,
+    "eligible_before_deduplication": 11864,
+    "near_duplicates": 1,
+    "eligible_after_deduplication": 11863
+  },
+  "top_archive_categories": {
+    "politics and conflicts": 7460,
+    "united states": 7213,
+    "north america": 6748,
+    "europe": 5469,
+    "crime and law": 4394,
+    "asia": 3500,
+    "united kingdom": 2782,
+    "disasters and accidents": 2748,
+    "sports": 2304,
+    "economy and business": 2221,
+    "culture and entertainment": 2126,
+    "oceania": 1979,
+    "science and technology": 1968,
+    "middle east": 1696,
+    "australia": 1613,
+    "africa": 1271,
+    "canada": 1221,
+    "health": 1210,
+    "england": 1064,
+    "transport": 1037,
+    "iain macdonald (wikinewsie)": 856,
+    "published": 853,
+    "obituaries": 815,
+    "elections": 795,
+    "aviation": 793,
+    "internet": 780,
+    "russia": 706,
+    "football (soccer)": 682,
+    "south america": 670,
+    "china": 662,
+    "religion": 657,
+    "california": 655,
+    "france": 647,
+    "iraq": 638,
+    "environment": 601,
+    "india": 599,
+    "human rights": 594,
+    "united nations": 586,
+    "new zealand": 583,
+    "germany": 577
+  },
+  "splits": {
+    "train": {
+      "science": 302,
+      "politics": 1718,
+      "sports": 622,
+      "health": 193,
+      "law": 637,
+      "environment": 67,
+      "economy": 361,
+      "disasters": 528,
+      "weather": 63,
+      "culture": 374,
+      "education": 32
+    },
+    "validation": {
+      "law": 182,
+      "economy": 81,
+      "politics": 311,
+      "health": 30,
+      "sports": 109,
+      "science": 70,
+      "disasters": 166,
+      "culture": 91,
+      "environment": 6,
+      "weather": 4,
+      "education": 3
+    },
+    "test": {
+      "science": 59,
+      "sports": 271,
+      "culture": 78,
+      "politics": 322,
+      "law": 144,
+      "disasters": 100,
+      "economy": 27,
+      "health": 33,
+      "environment": 7,
+      "education": 4,
+      "weather": 5
+    }
+  },
+  "period": [
+    "2005-09-25",
+    "2024-11-04"
+  ],
+  "cutoffs": [
+    "2010-01-09",
+    "2012-07-14"
+  ]
+}

@@ -23,3 +23,15 @@ dist/
 *~
 .idea/
 .vscode/
+
+# Local corpus texts, caches and Python environment
+research/data/corpus.jsonl
+research/.cache/
+__pycache__/
+.venv/
+research/replication/
+research/data-local/
+research/figures-local/
+research/annotation-local/
+research/enwikinews-*.xml.bz2
+!figures/*.pdf

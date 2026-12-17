@@ -1,0 +1,547 @@
+{
+  "provenance": {
+    "config": {
+      "seeds": [
+        17,
+        26,
+        43,
+        61,
+        89
+      ],
+      "microclusters": 32,
+      "min_cluster_size": 24,
+      "representatives": 5,
+      "center_cosine_floor": 0.3,
+      "description_thresholds": [
+        0.25,
+        0.35,
+        0.45,
+        0.55
+      ],
+      "target_topics": [
+        12,
+        16,
+        20,
+        24,
+        28,
+        30
+      ],
+      "minilm": {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+      },
+      "qwen": {
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+      },
+      "embedding_tokens": 128,
+      "generation_tokens": 34,
+      "bootstrap_repetitions": 300,
+      "bootstrap_months": 3,
+      "bootstrap_seed": 773
+    },
+    "data_sha256": "1e0f0af03237af419e63a95d426c91ed2d59e172606d392ee247fc59497e56f2",
+    "code_sha256": {
+      "experiment.py": "e161cb1e5d07eeddabf6231abcfc5ecab4145b9c5d993444f3b5817dfa8dfbfa",
+      "refinement.py": "e6c4157c90142b90735bdc5d48b0a8ee34e63c2b655c0fbe0a0f55dc659378e1",
+      "models.py": "de470dca02aaa247b7f329b45876b4cc7cddff400effe4cc6b4b999028176b49",
+      "description_prompt.txt": "8010359969b2391691224da4ddf9f0d3f1d9fd12f7a1b1a575519c2ebb286588"
+    },
+    "device": "cpu",
+    "platform": "macOS-14.5-arm64-arm-64bit"
+  },
+  "counts": {
+    "train": 4897,
+    "validation": 1053,
+    "test": 1050
+  },
+  "embedding_seconds": 45.092317207716405,
+  "selected": {
+    "threshold": 0.25,
+    "topics": 30,
+    "runs": [
+      {
+        "seed": 17,
+        "hybrid": {
+          "ari": 0.2077474284742219,
+          "nmi": 0.4640971562585101,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        },
+        "document_only": {
+          "ari": 0.21532697698370146,
+          "nmi": 0.4441751384132727,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        }
+      },
+      {
+        "seed": 26,
+        "hybrid": {
+          "ari": 0.20275665811924778,
+          "nmi": 0.47133712263409705,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        },
+        "document_only": {
+          "ari": 0.2336228125450227,
+          "nmi": 0.4671958840252435,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        }
+      },
+      {
+        "seed": 43,
+        "hybrid": {
+          "ari": 0.1910798561107842,
+          "nmi": 0.4530776706279831,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        },
+        "document_only": {
+          "ari": 0.2312432337468106,
+          "nmi": 0.4626028148198442,
+          "coverage": 1.0,
+          "assigned_topics": 29
+        }
+      },
+      {
+        "seed": 61,
+        "hybrid": {
+          "ari": 0.2147750201483512,
+          "nmi": 0.4685408044292563,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        },
+        "document_only": {
+          "ari": 0.24077675674106283,
+          "nmi": 0.4788719702279273,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        }
+      },
+      {
+        "seed": 89,
+        "hybrid": {
+          "ari": 0.18504357688474196,
+          "nmi": 0.43795724431962185,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        },
+        "document_only": {
+          "ari": 0.2001820561229029,
+          "nmi": 0.45182016375956213,
+          "coverage": 1.0,
+          "assigned_topics": 30
+        }
+      }
+    ],
+    "feasible": true
+  },
+  "grid": [
+    {
+      "threshold": 0.25,
+      "topics": 12,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.25,
+      "topics": 16,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.25,
+      "topics": 20,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.25,
+      "topics": 24,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.25,
+      "topics": 28,
+      "runs": [
+        {
+          "seed": 26,
+          "hybrid": {
+            "ari": 0.21199026351504494,
+            "nmi": 0.47464271300768024,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          },
+          "document_only": {
+            "ari": 0.23020899795319139,
+            "nmi": 0.4599902593418704,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          }
+        },
+        {
+          "seed": 61,
+          "hybrid": {
+            "ari": 0.22086080491015025,
+            "nmi": 0.4707629183150288,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          },
+          "document_only": {
+            "ari": 0.22411271749255882,
+            "nmi": 0.4567069503029761,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          }
+        },
+        {
+          "seed": 89,
+          "hybrid": {
+            "ari": 0.19891096586228305,
+            "nmi": 0.4467142576796154,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          },
+          "document_only": {
+            "ari": 0.2052250775977652,
+            "nmi": 0.4388209917327942,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          }
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "threshold": 0.25,
+      "topics": 30,
+      "runs": [
+        {
+          "seed": 17,
+          "hybrid": {
+            "ari": 0.2077474284742219,
+            "nmi": 0.4640971562585101,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.21532697698370146,
+            "nmi": 0.4441751384132727,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 26,
+          "hybrid": {
+            "ari": 0.20275665811924778,
+            "nmi": 0.47133712263409705,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2336228125450227,
+            "nmi": 0.4671958840252435,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 43,
+          "hybrid": {
+            "ari": 0.1910798561107842,
+            "nmi": 0.4530776706279831,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2312432337468106,
+            "nmi": 0.4626028148198442,
+            "coverage": 1.0,
+            "assigned_topics": 29
+          }
+        },
+        {
+          "seed": 61,
+          "hybrid": {
+            "ari": 0.2147750201483512,
+            "nmi": 0.4685408044292563,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.24077675674106283,
+            "nmi": 0.4788719702279273,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 89,
+          "hybrid": {
+            "ari": 0.18504357688474196,
+            "nmi": 0.43795724431962185,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2001820561229029,
+            "nmi": 0.45182016375956213,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "threshold": 0.35,
+      "topics": 12,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.35,
+      "topics": 16,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.35,
+      "topics": 20,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.35,
+      "topics": 24,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.35,
+      "topics": 28,
+      "runs": [
+        {
+          "seed": 26,
+          "hybrid": {
+            "ari": 0.19718708614382,
+            "nmi": 0.45292779002574046,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          },
+          "document_only": {
+            "ari": 0.23020899795319139,
+            "nmi": 0.4599902593418704,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          }
+        },
+        {
+          "seed": 89,
+          "hybrid": {
+            "ari": 0.19618883867910794,
+            "nmi": 0.4454089886391956,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          },
+          "document_only": {
+            "ari": 0.2052250775977652,
+            "nmi": 0.4388209917327942,
+            "coverage": 1.0,
+            "assigned_topics": 28
+          }
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "threshold": 0.35,
+      "topics": 30,
+      "runs": [
+        {
+          "seed": 17,
+          "hybrid": {
+            "ari": 0.2095338412227462,
+            "nmi": 0.4713088323857529,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.21532697698370146,
+            "nmi": 0.4441751384132727,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 26,
+          "hybrid": {
+            "ari": 0.18442519424235312,
+            "nmi": 0.4517885085531858,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2336228125450227,
+            "nmi": 0.4671958840252435,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 43,
+          "hybrid": {
+            "ari": 0.1910798561107842,
+            "nmi": 0.4530776706279831,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2312432337468106,
+            "nmi": 0.4626028148198442,
+            "coverage": 1.0,
+            "assigned_topics": 29
+          }
+        },
+        {
+          "seed": 61,
+          "hybrid": {
+            "ari": 0.18411157154159477,
+            "nmi": 0.46103455406246185,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.24077675674106283,
+            "nmi": 0.4788719702279273,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 89,
+          "hybrid": {
+            "ari": 0.18941059151237993,
+            "nmi": 0.44227379844466985,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2001820561229029,
+            "nmi": 0.45182016375956213,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "threshold": 0.45,
+      "topics": 12,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.45,
+      "topics": 16,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.45,
+      "topics": 20,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.45,
+      "topics": 24,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.45,
+      "topics": 28,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.45,
+      "topics": 30,
+      "runs": [
+        {
+          "seed": 26,
+          "hybrid": {
+            "ari": 0.1900838738337953,
+            "nmi": 0.4514013185943878,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2336228125450227,
+            "nmi": 0.4671958840252435,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        },
+        {
+          "seed": 89,
+          "hybrid": {
+            "ari": 0.19619881959457053,
+            "nmi": 0.44394636436694246,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          },
+          "document_only": {
+            "ari": 0.2001820561229029,
+            "nmi": 0.45182016375956213,
+            "coverage": 1.0,
+            "assigned_topics": 30
+          }
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 12,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 16,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 20,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 24,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 28,
+      "runs": [],
+      "feasible": false
+    },
+    {
+      "threshold": 0.55,
+      "topics": 30,
+      "runs": [],
+      "feasible": false
+    }
+  ]
+}

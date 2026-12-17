@@ -2,7 +2,9 @@ name: Build
 
 on:
   push:
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   latex:
@@ -53,7 +55,7 @@ jobs:
           EOF
           tectonic -o .ci-fontcheck .ci-fontcheck/fontcheck.tex
 
-      - name: Build template
+      - name: Build article
         run: mkdir -p build && tectonic -o build article.tex
 
       - name: Build example
@@ -66,11 +68,12 @@ jobs:
           tectonic -o build example.tex
 
       - name: Upload article PDF
-        if: always() && steps.fonts.outcome == 'success' && hashFiles('build/article.pdf') != ''
+        if: success() && hashFiles('build/article.pdf') != ''
         uses: actions/upload-artifact@v7
         with:
+          name: article-pdf
           path: build/article.pdf
-          archive: false
+          if-no-files-found: error
 
       - name: Upload example PDF
         if: always() && steps.fonts.outcome == 'success' && hashFiles('example/build/example.pdf') != ''
